@@ -17,6 +17,7 @@ export default function BhpNav() {
             <NavLink to="/tra-cuu-sinh-vien" style={linkStyle}>Tra cứu sinh viên</NavLink>
             <NavLink to="/danh-sach-sinh-vien" style={linkStyle}>Danh sách sinh viên</NavLink>
             <NavLink to="/sinh-vien/new" style={linkStyle}>➕ Thêm sinh viên</NavLink>
+            <NavLink to="/thong-ke">📊 Thống kê</NavLink> {/* ✅ thêm */}
         </nav>
     );
 }
